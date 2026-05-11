@@ -1,0 +1,14 @@
+# MCP / Playwright artifacts
+.playwright-mcp/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Robot Framework outputs
+log.html
+report.html
+output.xml
+*.png
+selenium-screenshot-*.png
